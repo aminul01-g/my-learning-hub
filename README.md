@@ -91,7 +91,7 @@ This project draws inspiration from several high-quality resources:
 - **MIT OpenCourseWare** (ML & DL).
 
 ## ⚖️ License
-This repository is licensed under the [MIT License](LICENSE). Feel free to use the code for your own learning!
+This repository is licensed under the [Apache License 2.0](LICENSE). Feel free to use the code for your own learning!
 
 ---
 <div align="center">
